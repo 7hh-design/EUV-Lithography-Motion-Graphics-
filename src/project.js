@@ -5,6 +5,8 @@ export const project = {
   targetDurationSeconds: 100,
   language: "Iraqi Arabic narration; English technical labels",
   voiceoverEmbedded: false,
+  deliverableStatus: "interactive storyboard preview; final MP4 and recorded voice-over not yet delivered",
+  productionMaster: "docs/PRODUCTION_MASTER_AR.md",
   scenes: [
     { id: 1, title: "The Microchip", seconds: 12, purpose: "Hook: lithography patterns advanced chips." },
     { id: 2, title: "EUV Lithography", seconds: 13, purpose: "Introduce 13.5 nm extreme ultraviolet light." },
