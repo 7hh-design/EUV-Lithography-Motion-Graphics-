@@ -1,47 +1,41 @@
 # EUV Lithography — Motion Graphics
 
-A vertical science explainer about the role of the CO₂ laser system in generating EUV light for advanced semiconductor lithography.
+A vertical Arabic science explainer preview about the role of the CO₂ drive-laser system in generating EUV light for advanced semiconductor lithography.
 
-## Current deliverable: timed storyboard preview
-- 9:16 composition target
-- 1080 × 1920 delivery target
-- 30 fps delivery target
-- 100-second scene timeline
-- Seven connected scenes with play/pause, previous/next and a timeline clock
-- CSS/SVG motion graphics; no voice-over or third-party footage embedded
+## Current repository deliverable
+- Responsive 9:16 browser-based motion-graphics storyboard
+- 1080 × 1920 composition target
+- 30 fps production target
+- 100-second timeline across seven connected scenes
+- Play/pause, previous/next scene controls, and timeline clock
+- Arabic RTL explanatory copy with English technical labels
+- Original CSS/SVG explanatory graphics; no ASML footage or third-party video embedded
+- A visible label identifies the visuals as illustrations, not actual equipment footage
 
 ## Open the preview
-After enabling GitHub Pages (steps below), the site will be available at:
+https://7hh-design.github.io/EUV-Lithography-Motion-Graphics-/
 
-`https://7hh-design.github.io/EUV-Lithography-Motion-Graphics-/`
-
-## Enable GitHub Pages once
-1. Open this repository on GitHub.
-2. Open **Settings** → **Pages**.
-3. Under **Build and deployment**, choose **GitHub Actions** as the source.
-4. Return to **Actions** and wait for **Deploy motion graphics preview** to finish successfully.
-5. Open the preview URL above on your iPhone.
-
-Every push that changes `index.html` will redeploy the preview automatically.
+If Pages has not yet been enabled, open Settings → Pages, choose GitHub Actions as the source, then run or wait for the workflow Deploy motion graphics preview.
 
 ## Project files
-- `index.html` — timed browser storyboard preview
-- `src/project.js` — project metadata and seven-scene plan
-- `docs/SHOTLIST.md` — scene-by-scene production shot list
-- `docs/SCIENCE_NOTES.md` — scientific accuracy guardrails
-- `.github/workflows/pages.yml` — automatic preview deployment
+- index.html — interactive timed storyboard preview
+- src/project.js — project metadata and seven-scene plan
+- docs/SHOTLIST.md — English scene-by-scene production shot list
+- docs/SHOTLIST_AR.md — Arabic production shot list and visual rules
+- docs/NARRATION_AR.md — Iraqi Arabic narration draft
+- docs/SCIENCE_NOTES.md — scientific accuracy guardrails
 
 ## Scientific guardrails
-1. The CO₂ laser does not directly draw transistor patterns; it is part of the EUV source system.
-2. A pre-pulse conditions the tin droplet; a main pulse creates hot plasma.
-3. The plasma emits EUV radiation; 13.5 nm is the lithography wavelength.
-4. Specialized multilayer mirrors collect and guide EUV through the optical system.
-5. The patterned mask/reticle is projected onto a silicon wafer.
-6. Do not generalize equipment layout across all system generations.
+1. The CO₂ laser is part of the EUV source; it does not directly draw transistor patterns.
+2. A pre-pulse reshapes a molten tin droplet; the main pulse creates hot plasma.
+3. The tin plasma emits EUV radiation, including the 13.5 nm wavelength used for lithography.
+4. EUV is strongly absorbed by air and most materials; the optical path operates in vacuum.
+5. Specialized multilayer mirrors guide EUV to the reflective reticle and through projection optics to the wafer.
+6. Do not generalize equipment layout or unverified performance specifications across system generations.
 
-## Important production status
-This is a timed motion-graphics storyboard preview, **not a rendered MP4 master**. It does not yet contain verified ASML footage, final Iraqi Arabic voice-over, final sound mix, or an exported 1080×1920 30 fps video. Those stages must be completed and reviewed before publication.
+## Production status — important
+This repository currently contains an interactive storyboard preview, not a rendered MP4 master. It does not include a recorded Iraqi Arabic voice-over, a final sound mix, licensed ASML footage, or a verified 1080×1920 30 fps export. The narration and shot-list documents are production materials, not embedded audio/video. Review and render those stages separately before publication.
 
 ## Credits
-Concept and direction: Haider Naseer  
+Concept and direction: Haider Naseer
 Laser Engineering & Optoelectronics
